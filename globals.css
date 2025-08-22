@@ -1,0 +1,6 @@
+/* 🚫 Hide only the Next.js bottom-left logo */
+.nextjs-portal,
+vercel-toolbar {
+  display: none !important;
+  visibility: hidden !important;
+}
